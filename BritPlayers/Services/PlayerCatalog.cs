@@ -14,7 +14,7 @@ public static class PlayerCatalog
         new("Aaron P Summerscale", "aaron-p-summerscale", "Grandmaster", "b. 1969"),
         new("Dharshan Kumaran", "dharshan-kumaran", "Grandmaster", "b. 1975"),
         new("Neil McDonald", "neil-mcdonald", "Grandmaster", "b. 1967"),
-        new("Chis G Ward", "chris-g-ward", "Grandmaster", "b. 1968"),
+        new("Chris G Ward", "chris-g-ward", "Grandmaster", "b. 1968"),
         new("James C Howell", "james-c-howell", "Grandmaster", "b. 1967"),
         new("John M Emms", "john-m-emms", "Grandmaster", "b. 1967"),
         new("Keith C Arkell", "keith-c-arkell", "Grandmaster", "b. 1961"),

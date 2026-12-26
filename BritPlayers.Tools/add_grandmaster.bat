@@ -4,7 +4,7 @@ setlocal
 rem Generate Data\pgn_in\<slug>.pgn with Scid vs PC before running.
 rem Edit these values for the player. Add --photo "C:\path\to\licensed-photo.jpg" if needed.
 set "PYTHON=python"
-set "PLAYER_NAME=Matthew J. Turner"
+set "PLAYER_NAME=John Shaw"
 set "PLAYER_SLUG=john-shaw"
 set "PLAYER_DATES=b. 1968"
 set "STOCKFISH_PATH=D:\scid\stockfish-windows-x86-64-universal\stockfish\stockfish-windows-x86-64-universal.exe"

@@ -1,14 +1,38 @@
 {
   "source": "FIDE profile standard ratings",
-  "asOf": "2026-11-19",
+  "asOf": "2026-12-26",
   "players": {
-    "dharshan-kumaran": {
-      "fideId": 401978,
-      "standard": 2505
+    "matthew-j-turner": {
+      "fideId": 402893,
+      "standard": 2460
+    },
+    "nicholas-pert": {
+      "fideId": 403989,
+      "standard": 2493
+    },
+    "jonathan-f-parker": {
+      "fideId": 400580,
+      "standard": 2502
+    },
+    "luke-j-mcshane": {
+      "fideId": 404853,
+      "standard": 2610
+    },
+    "jonathan-rowson": {
+      "fideId": 2400561,
+      "standard": 2524
     },
     "aaron-p-summerscale": {
       "fideId": 400980,
       "standard": 2395
+    },
+    "dharshan-kumaran": {
+      "fideId": 401978,
+      "standard": 2505
+    },
+    "neil-mcdonald": {
+      "fideId": 400629,
+      "standard": 2381
     },
     "chris-g-ward": {
       "fideId": 400203,
@@ -24,7 +48,7 @@
     },
     "keith-c-arkell": {
       "fideId": 400270,
-      "standard": 2372
+      "standard": 2379
     },
     "peter-k-wells": {
       "fideId": 400327,
@@ -48,11 +72,11 @@
     },
     "mark-l-hebden": {
       "fideId": 400084,
-      "standard": 2341
+      "standard": 2344
     },
     "stuart-c-conquest": {
       "fideId": 400181,
-      "standard": 2495
+      "standard": 2476
     },
     "jonathan-p-levitt": {
       "fideId": 400220,
@@ -60,7 +84,7 @@
     },
     "anthony-c-kosten": {
       "fideId": 400114,
-      "standard": 2373
+      "standard": 2372
     },
     "joseph-g-gallagher": {
       "fideId": 1303422,
@@ -68,7 +92,7 @@
     },
     "william-n-watson": {
       "fideId": 400157,
-      "standard": 2473
+      "standard": 2476
     },
     "david-r-norwood": {
       "fideId": 400106,
@@ -80,7 +104,7 @@
     },
     "michael-adams": {
       "fideId": 400041,
-      "standard": 2597
+      "standard": 2594
     },
     "julian-m-hodgson": {
       "fideId": 400076,
@@ -88,7 +112,7 @@
     },
     "glenn-c-flear": {
       "fideId": 400165,
-      "standard": 2319
+      "standard": 2326
     },
     "james-h-plaskett": {
       "fideId": 400238,

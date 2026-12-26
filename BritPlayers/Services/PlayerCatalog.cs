@@ -6,6 +6,7 @@ public static class PlayerCatalog
 {
     public static readonly IReadOnlyList<PlayerEntry> All =
     [
+        new("John Shaw", "john-shaw", "Grandmaster", "b. 1968"),
         new("Matthew J. Turner", "matthew-j-turner", "Grandmaster", "b. 1975"),
         new("Nicholas Pert", "nicholas-pert", "Grandmaster", "b. 1981"),
         new("Jonathan F Parker", "jonathan-f-parker", "Grandmaster", "b. 1984"),

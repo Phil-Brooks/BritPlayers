@@ -6,6 +6,7 @@ public static class UpdateCatalog
 {
     public static readonly IReadOnlyList<UpdateEntry> All =
     [
+        new(new DateOnly(2026, 12, 30), "David W. L. Howell", UpdateType.AddedPlayer, "Player added with 2199 games"),
         new(new DateOnly(2026, 12, 28), "Jacob Aagaard", UpdateType.AddedPlayer, "Player added with 1166 games"),
         new(new DateOnly(2026, 12, 27), "Daniel W. Gormally", UpdateType.AddedPlayer, "Player added with 2014 games"),
         new(new DateOnly(2026, 12, 26), "John Shaw", UpdateType.AddedPlayer, "Player added with 1020 games"),
